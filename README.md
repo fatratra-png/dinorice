@@ -7,27 +7,48 @@
   a blurred bottom dock and a colorful prompt.
 </p>
 
+<p align="center">
+  <img alt="Fedora Workstation" src="https://img.shields.io/badge/Fedora-Workstation-FF6B6B?style=flat-square&logo=fedora&logoColor=white">
+  <img alt="GNOME 50" src="https://img.shields.io/badge/GNOME-50-FFA502?style=flat-square&logo=gnome&logoColor=white">
+  <img alt="Theme: WhiteSur" src="https://img.shields.io/badge/theme-WhiteSur-2ED573?style=flat-square">
+  <img alt="Prompt: oh-my-posh" src="https://img.shields.io/badge/prompt-oh--my--posh-1E90FF?style=flat-square">
+  <img alt="Editor: Neovim" src="https://img.shields.io/badge/editor-Neovim-A55EEA?style=flat-square&logo=neovim&logoColor=white">
+</p>
+
 ![dinorice desktop](screenshots/desktop.webp)
 
-## Before and after
+<h2><img src="assets/before-after.svg" alt="Before and after" height="40"></h2>
 
-| Stock Fedora Workstation | dinorice |
-| --- | --- |
-| ![Stock Fedora 39 desktop with the Settings app](screenshots/before/fedora-39-desktop.webp) | ![dinorice desktop with the bottom dock](screenshots/desktop.webp) |
-| ![Stock Fedora 38 overview with Firefox and GNOME Terminal](screenshots/before/fedora-38-overview.webp) | ![Translucent Ptyxis terminal with the oh-my-posh prompt](screenshots/terminal.webp) |
+<table>
+  <tr>
+    <th>Stock Fedora Workstation</th>
+    <th>dinorice</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/before/fedora-39-desktop.webp" alt="Stock Fedora 39 desktop with the Settings app"></td>
+    <td><img src="screenshots/desktop.webp" alt="dinorice desktop with the bottom dock"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/before/fedora-38-overview.webp" alt="Stock Fedora 38 overview with Firefox and GNOME Terminal"></td>
+    <td><img src="screenshots/terminal.webp" alt="Translucent Ptyxis terminal with the oh-my-posh prompt"></td>
+  </tr>
+</table>
 
-## Gallery
+<h2><img src="assets/gallery.svg" alt="Gallery" height="40"></h2>
 
-**Neovim** in Neovide, with a translucent background and the file picker open
-(config: [nvim-config](https://github.com/fatratra-png/nvim-config)). File names are blurred.
+<table>
+  <tr>
+    <td width="50%"><img src="screenshots/neovim.webp" alt="Neovide with the snacks file picker"></td>
+    <td width="50%"><img src="screenshots/ecosia.webp" alt="Ecosia browser with a teal title bar"></td>
+  </tr>
+  <tr>
+    <td><b>Neovim</b> in Neovide, translucent, with the file picker open.
+      Config: <a href="https://github.com/fatratra-png/nvim-config">nvim-config</a>. File names are blurred.</td>
+    <td><b>Ecosia</b> with the system title bar, tinted to match its active tab. Tab titles are blurred.</td>
+  </tr>
+</table>
 
-![Neovide with the snacks file picker](screenshots/neovim.webp)
-
-**Ecosia** with the system title bar, tinted to match its active tab. Tab titles are blurred.
-
-![Ecosia browser with a teal title bar](screenshots/ecosia.webp)
-
-## What you need
+<h2><img src="assets/what-you-need.svg" alt="What you need" height="40"></h2>
 
 Install these first, then run the installer.
 
@@ -71,9 +92,9 @@ Extension Manager app. The installer turns on the ones it finds and loads their 
 
 - [Ptyxis](https://gitlab.gnome.org/chergert/ptyxis), the default terminal on recent Fedora releases.
 - [oh-my-posh](https://ohmyposh.dev) for the prompt.
-- Optional: [Neovide](https://neovide.dev) in `~/.local/bin`, for Neovim in its own window. Super+N opens it.
+- Optional: [Neovide](https://neovide.dev) in `~/.local/bin`, for Neovim in its own window. <kbd>Super</kbd> + <kbd>N</kbd> opens it.
 
-## Install
+<h2><img src="assets/install.svg" alt="Install" height="40"></h2>
 
 ```sh
 git clone https://github.com/fatratra-png/dinorice
@@ -94,26 +115,30 @@ Finish with the two steps it prints: add the oh-my-posh line to `~/.bashrc`, the
 To restore your old settings: `dconf load /org/gnome/desktop/ < ~/.dinorice-backup-<date>/_org_gnome_desktop_.ini`
 (same for the other files in that folder).
 
-## Colors
+<h2><img src="assets/colors.svg" alt="Colors" height="40"></h2>
+
+<img src="assets/palette.svg" alt="Palette: #FF6B6B, #FFA502, #FECA57, #2ED573, #1E90FF, #A55EEA, #102A27, #000000" width="100%">
 
 | Color | Where |
 | --- | --- |
-| `#102a27` at 85% | Title bars drawn by GNOME (Neovide, Alacritty, Ecosia) |
-| `#000000` at 60% | Ptyxis header bar, with the terminal at 85% opacity |
 | `#FF6B6B` `#FFA502` `#FECA57` `#2ED573` `#1E90FF` `#A55EEA` | Prompt segments: user, path, git, run time, clock, arrow |
+| `#102A27` at 85% | Title bars drawn by GNOME (Neovide, Alacritty, Ecosia) |
+| `#000000` at 60% | Ptyxis header bar, with the terminal at 85% opacity |
 | Yellow | GNOME accent color |
 
-## Keyboard shortcuts
+<h2><img src="assets/shortcuts.svg" alt="Keyboard shortcuts" height="40"></h2>
 
 | Keys | Opens |
 | --- | --- |
-| Super+T | Terminal (Ptyxis) |
-| Super+N | Neovim (Neovide) |
-| Super+B | Ecosia |
-| Super+D | Files |
-| Super+C / Super+Z / Super+I | VS Code / Zed / IntelliJ IDEA |
+| <kbd>Super</kbd> + <kbd>T</kbd> | Terminal (Ptyxis) |
+| <kbd>Super</kbd> + <kbd>N</kbd> | Neovim (Neovide) |
+| <kbd>Super</kbd> + <kbd>B</kbd> | Ecosia |
+| <kbd>Super</kbd> + <kbd>D</kbd> | Files |
+| <kbd>Super</kbd> + <kbd>C</kbd> | VS Code |
+| <kbd>Super</kbd> + <kbd>Z</kbd> | Zed |
+| <kbd>Super</kbd> + <kbd>I</kbd> | IntelliJ IDEA |
 
-## Notes
+<h2><img src="assets/notes.svg" alt="Notes" height="40"></h2>
 
 - The wallpaper is not included.
 - Ecosia only gets the themed title bar if you turn on *Use system title bar and borders* in its settings.
@@ -121,7 +146,7 @@ To restore your old settings: `dconf load /org/gnome/desktop/ < ~/.dinorice-back
 - Dash to Panel stores its layout per monitor. On a different screen it falls back to its defaults, so you may need to set the dock to the bottom again.
 - Apps run through XWayland can look slightly blurry with fractional scaling (125%, 150%).
 
-## Credits
+<h2><img src="assets/credits.svg" alt="Credits" height="40"></h2>
 
 "Before" screenshots by the Fedora Project, from Wikimedia Commons:
 [Fedora Workstation 39 Desktop](https://commons.wikimedia.org/wiki/File:Fedora_Workstation_39_Desktop_English.png) (GPL) and
