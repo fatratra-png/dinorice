@@ -1,0 +1,18 @@
+/* dinorice: black translucent Ptyxis header bar */
+window.ptyxis-window headerbar.main-header-bar,
+window.ptyxis-window headerbar.main-header-bar:backdrop {
+  background-color: rgba(0, 0, 0, 0.6);
+  background-image: none;
+  box-shadow: none;
+  border-color: transparent;
+}
+
+/* dinorice: GNOME-drawn title bars (XWayland apps such as Neovide, Alacritty, Ecosia) in dark teal #102a27 */
+window.ssd-frame,
+window.ssd-frame headerbar,
+window.ssd-frame headerbar:backdrop {
+  background-color: rgba(16, 42, 39, 0.85);
+  background-image: none;
+  box-shadow: none;
+  border-color: transparent;
+}
