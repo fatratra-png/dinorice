@@ -7,7 +7,7 @@ window.ptyxis-window headerbar.main-header-bar:backdrop {
   border-color: transparent;
 }
 
-/* dinorice: GNOME-drawn title bars (XWayland apps such as Neovide, Alacritty, Ecosia) in dark teal #102a27 */
+/* dinorice: title bars GNOME draws for X11 apps, in dark teal #102a27 */
 window.ssd-frame,
 window.ssd-frame headerbar,
 window.ssd-frame headerbar:backdrop {

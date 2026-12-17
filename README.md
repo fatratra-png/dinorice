@@ -36,17 +36,10 @@
 
 <h2><img src="assets/gallery.svg" alt="Gallery" height="40"></h2>
 
-<table>
-  <tr>
-    <td width="50%"><img src="screenshots/neovim.webp" alt="Neovide with the snacks file picker"></td>
-    <td width="50%"><img src="screenshots/ecosia.webp" alt="Ecosia browser with a teal title bar"></td>
-  </tr>
-  <tr>
-    <td><b>Neovim</b> in Neovide, translucent, with the file picker open.
-      Config: <a href="https://github.com/fatratra-png/nvim-config">nvim-config</a>. File names are blurred.</td>
-    <td><b>Ecosia</b> with the system title bar, tinted to match its active tab. Tab titles are blurred.</td>
-  </tr>
-</table>
+![Neovide with the snacks file picker](screenshots/neovim.webp)
+
+**Neovim** in Neovide, translucent, with the file picker open.
+Config: [nvim-config](https://github.com/fatratra-png/nvim-config). File names are blurred.
 
 <h2><img src="assets/what-you-need.svg" alt="What you need" height="40"></h2>
 
@@ -92,7 +85,7 @@ Extension Manager app. The installer turns on the ones it finds and loads their 
 
 - [Ptyxis](https://gitlab.gnome.org/chergert/ptyxis), the default terminal on recent Fedora releases.
 - [oh-my-posh](https://ohmyposh.dev) for the prompt.
-- Optional: [Neovide](https://neovide.dev) in `~/.local/bin`, for Neovim in its own window. <kbd>Super</kbd> + <kbd>N</kbd> opens it.
+- Optional: [Neovide](https://neovide.dev), for Neovim in its own window.
 
 <h2><img src="assets/install.svg" alt="Install" height="40"></h2>
 
@@ -104,9 +97,8 @@ cd dinorice
 
 The installer saves your current GNOME settings to `~/.dinorice-backup-<date>/` first. Then it:
 
-- loads the desktop, extension, Ptyxis and keyboard shortcut settings (`gnome/`);
+- loads the desktop, extension and Ptyxis settings (`gnome/`);
 - adds `gtk-4.0/dinorice.css` to your GTK 4 config for the title bars;
-- installs the Neovide and Alacritty launchers, which run them through XWayland so GNOME draws their themed title bar;
 - adds the Flatpak overrides that let Flatpak apps use the GTK theme;
 - copies the prompt to `~/.config/oh-my-posh/`.
 
@@ -122,31 +114,18 @@ To restore your old settings: `dconf load /org/gnome/desktop/ < ~/.dinorice-back
 | Color | Where |
 | --- | --- |
 | `#FF6B6B` `#FFA502` `#FECA57` `#2ED573` `#1E90FF` `#A55EEA` | Prompt segments: user, path, git, run time, clock, arrow |
-| `#102A27` at 85% | Title bars drawn by GNOME (Neovide, Alacritty, Ecosia) |
+| `#102A27` at 85% | Title bars GNOME draws for X11 apps |
 | `#000000` at 60% | Ptyxis header bar, with the terminal at 85% opacity |
 | Yellow | GNOME accent color |
-
-<h2><img src="assets/shortcuts.svg" alt="Keyboard shortcuts" height="40"></h2>
-
-| Keys | Opens |
-| --- | --- |
-| <kbd>Super</kbd> + <kbd>T</kbd> | Terminal (Ptyxis) |
-| <kbd>Super</kbd> + <kbd>N</kbd> | Neovim (Neovide) |
-| <kbd>Super</kbd> + <kbd>B</kbd> | Ecosia |
-| <kbd>Super</kbd> + <kbd>D</kbd> | Files |
-| <kbd>Super</kbd> + <kbd>C</kbd> | VS Code |
-| <kbd>Super</kbd> + <kbd>Z</kbd> | Zed |
-| <kbd>Super</kbd> + <kbd>I</kbd> | IntelliJ IDEA |
 
 <h2><img src="assets/notes.svg" alt="Notes" height="40"></h2>
 
 - The wallpaper is not included.
-- Ecosia only gets the themed title bar if you turn on *Use system title bar and borders* in its settings.
-  The included Flatpak override starts it through XWayland, which that needs.
 - Dash to Panel stores its layout per monitor. On a different screen it falls back to its defaults, so you may need to set the dock to the bottom again.
-- Apps run through XWayland can look slightly blurry with fractional scaling (125%, 150%).
 
 <h2><img src="assets/credits.svg" alt="Credits" height="40"></h2>
+
+Licensed under [MIT](LICENSE.md).
 
 "Before" screenshots by the Fedora Project, from Wikimedia Commons:
 [Fedora Workstation 39 Desktop](https://commons.wikimedia.org/wiki/File:Fedora_Workstation_39_Desktop_English.png) (GPL) and
