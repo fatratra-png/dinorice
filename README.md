@@ -1,4 +1,6 @@
-<h1 align="center">dinorice</h1>
+<h1 align="center">
+  <img src="logo.svg" alt="dinorice" width="520">
+</h1>
 
 <p align="center">
   A GNOME rice for Fedora: macOS-style window buttons, translucent dark title bars,
