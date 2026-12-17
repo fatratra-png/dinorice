@@ -1,0 +1,12 @@
+blur-my-shell@aunetx
+user-theme@gnome-shell-extensions.gcampax.github.com
+dash-to-panel@jderose9.github.com
+gnome-clipboard@b00f.github.io
+osd-volume-number@deminder
+color-picker@tuberry
+just-perfection-desktop@just-perfection
+screenshort-cut@pauloimon
+tinted-shell@pakovm
+caffeine@patapon.info
+azclock@azclock.gitlab.com
+apps-menu@gnome-shell-extensions.gcampax.github.com
